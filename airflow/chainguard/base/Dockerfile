@@ -11,7 +11,7 @@ RUN git checkout ${AIRFLOW_FORK_BRANCH} && \
   npm install --force && \
   npm run build
 
-FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/python:3.12-dev as dev
+FROM europe-north1-docker.pkg.dev/cgr-nav/pull-through/nav.no/python:3.12-dev
 
 ARG AIRFLOW_USER=airflow
 ARG AIRFLOW_UID=50000

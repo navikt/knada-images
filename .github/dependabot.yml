@@ -30,6 +30,7 @@ updates:
       - dependency-name: geopandas
       - dependency-name: great-expectations
       - dependency-name: pyarrow
+      - dependency-name: cryptography
   - package-ecosystem: "pip"
     directory: "/airflow/chainguard/dataverk"
     schedule:
