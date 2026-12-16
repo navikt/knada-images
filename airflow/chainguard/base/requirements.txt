@@ -20,7 +20,7 @@ pyarrow==25.0.1 # må pinnes da airflow 2 krever numpy < 2 og numpy < 2 krever p
 PyJWT==2.15.1
 pysftp==0.2.9
 python-google-places==1.4.2
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 shapely==2.2.0
 sqlparse==0.6.1
 vega==4.1.0
